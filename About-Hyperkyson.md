@@ -1,10 +1,19 @@
  Welcome to the page about Kyson. This is a page to tell the back story of young content creator. Kyson is a talented and driven 15-year-old content creator who has been making waves in the streaming world. Despite facing some unique challenges as a mixed-race individual, Kyson has refused to let anything hold him back from pursuing his dreams.
 
+# ![IMG_1847](https://user-images.githubusercontent.com/130249069/230740273-c83735dc-e5bc-456b-878b-dd2fabe79021.JPG)
+
 From a young age, Kyson has always had a passion for gaming and creating content. He spent countless hours perfecting his skills and building up a loyal fanbase of followers who were captivated by his engaging personality and entertaining streams.
 
 But being a young content creator comes with its own set of challenges, and Kyson has had to work harder than most to achieve his goals. As a mixed-race individual, he has had to navigate a sometimes-hostile environment and deal with the added pressure of being a minority in the gaming industry.
 
 Despite these obstacles, Kyson has persevered and continued to grow as a streamer. He has become an inspiration to many young people who are struggling to find their place in the world, showing them that with hard work and dedication, anything is possible.
+
+Here is his setup
+
+
+
+![IMG_1840](https://user-images.githubusercontent.com/130249069/230740296-693a6909-eef5-4ebb-a666-674cc522788c.jpg)
+
 
 Kyson's dedication to his craft has not gone unnoticed, and he has quickly become a rising star in the streaming world. With his unique perspective and engaging personality, there is no doubt that he has a bright future ahead of him. In addition to his dedication to his craft, Kyson is also a role model for young people who are passionate about gaming and content creation. He has always been open and honest with his fans about his struggles and challenges, and he is not afraid to speak out about the importance of diversity and inclusivity in the gaming industry.
 
